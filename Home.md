@@ -15,4 +15,4 @@ This wiki is the main source of documentation for developers working with (or co
 | [Controller](Controller) | Description about the controller of the player. |
 | [Character](Character) | Description about the character. |
 
-@Max: "I saw the future and we are going to win." :+1: :raised_hands: :boom:
+@Max "I saw the future and we are going to win." :+1: :raised_hands: :boom:
