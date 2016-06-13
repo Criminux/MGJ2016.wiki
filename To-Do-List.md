@@ -2,11 +2,15 @@
 ***
 
 Must have:
-- [x] GUI/HUD
+- [ ] GUI/HUD
+  - [ ] Menu
+  - [ ] In-Game:
+    - [ ] Live
+    - [ ] Score
 - [ ] Level Design
   1. [ ] Environment
   2. [ ] Objects
-- [ ] Characters
+- [ ] Characters:
   - [ ] Player:
     1. [ ] Models
     2. [ ] Textures
@@ -16,14 +20,16 @@ Must have:
     2. [ ] Textures
     3. [ ] Controller/AI ?
 - [ ] Setting
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Attacks:
+  - [ ] Standard attack
+  - [ ] Special
+- [ ] Sound:
+  - [ ] Movement
+  - [ ] Attack
+- [ ] Animations
+- [ ] Scores
 
 Nice to have:
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Music
+- [ ] Levels
 - [ ] 
