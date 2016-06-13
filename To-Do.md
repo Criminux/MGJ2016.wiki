@@ -9,8 +9,9 @@ Must have:
     - [ ] Live
     - [ ] Score
 - [ ] Level Design
-  1. [ ] Environment
+  1. [  ] Environment
   2. [ ] Objects
+  3. [ x ]
 - [ ] Characters:
   - [ ] Player:
     1. [ ] Models
