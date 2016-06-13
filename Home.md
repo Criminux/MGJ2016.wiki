@@ -6,17 +6,13 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Quick Navigation:
 
-|          About          |        To Do            |
+|      Categorie          |        Description      |
 | ----------------------- | ----------------------- |
-| [About](About MGJ2016 ) | [To Do List](To Do)     |
-| About our project.      | Task list which includes what to do, what is on going and what is done.  |
-
-
-
-[GUI/HUD](GUI/HUD)
-
-[Level Design](Level Design)
-
-[Controller](Controller)
+| [About](About MGJ2016 ) |  About our project.     |
+| [To Do List](To Do)     |  Task list which includes what to do, what is on going and what is done.  |
+| [GUI/HUD](GUI/HUD) | This is about what the GUI/HUD contains, etc. |
+| [Level Design](Level Design) | Description of the level design. |
+| [Controller](Controller) | Description about the controller of the player. |
+| [Character](Character) | Description about the character. |
 
 @Max: "I saw the future and we are going to win." :+1: :raised_hands: :boom:
