@@ -3,7 +3,7 @@
 # Tasks to do/on going
 
 Must have:
-- [x] GUI/HUD
+- [ ] GUI/HUD
   - [ ] Menu
   - [ ] In-Game:
     - [ ] Live
