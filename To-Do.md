@@ -16,6 +16,8 @@ Must have:
     1. [ ] Models
     2. [ ] Textures
     3. [ ] Controller
+       - [x] Movement
+       - [x] Shooting
   - [ ] Enemy:
     1. [ ] Models
     2. [ ] Textures
