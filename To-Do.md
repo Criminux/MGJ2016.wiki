@@ -35,5 +35,3 @@ Must have:
 
 Nice to have:
 - [x] Music
-- [ ] Levels
-- [ ] 
