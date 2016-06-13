@@ -11,7 +11,7 @@ Must have:
 - [ ] Level Design
   1. [  ] Environment
   2. [ ] Objects
-  3. [ x ] Room
+  3. [x] Room
 - [ ] Characters:
   - [ ] Player:
     1. [ ] Models
