@@ -27,13 +27,13 @@ Must have:
 - [ ] Attacks:
   - [ ] Standard attack
   - [ ] Special
-- [ ] Sound:
-  - [ ] Movement
-  - [ ] Attack
+- [x] Sound:
+  - [x] Movement
+  - [x] Attack
 - [ ] Animations
 - [ ] Scores
 
 Nice to have:
-- [ ] Music
+- [x] Music
 - [ ] Levels
 - [ ] 
