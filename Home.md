@@ -1,7 +1,5 @@
 Welcome to the MGJ2016!
 
-Welcome to Snowplow - the open-source, web-scale analytics platform powered by Hadoop, Hive and Redshift.
-
 This wiki is the main source of documentation for developers working with (or contributing to) the MGJ2016 project for the Microsoft Game Jam 2016.
 
 ## Quick Navigation:
