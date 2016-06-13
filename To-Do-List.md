@@ -1,8 +1,7 @@
 # Tasks to do:
 ***
-***
+
 Must have:
-***
 - [ ] GUI/HUD
 - [ ] Level Design
   1) [ ] Environment
@@ -16,7 +15,7 @@ Must have:
     1) [ ] Models
     2) [ ] Textures
     3) [ ] Controller/AI ?
-- [ ] 
+- [ ] Setting
 - [ ] 
 - [ ] 
 - [ ] 
