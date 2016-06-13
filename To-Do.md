@@ -6,7 +6,7 @@ Must have:
 - [ ] GUI/HUD
   - [ ] Menu
   - [ ] In-Game:
-    - [ ] Live
+    - [ ] Lifes
     - [ ] Score
 - [ ] Level Design
   1. [ ] Environment
