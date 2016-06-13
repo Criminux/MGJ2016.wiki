@@ -2,7 +2,7 @@
 ***
 
 Must have:
-- [ ] GUI/HUD
+- [x] GUI/HUD
 - [ ] Level Design
   1. [ ] Environment
   2. [ ] Objects
