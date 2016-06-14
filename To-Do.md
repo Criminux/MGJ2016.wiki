@@ -6,7 +6,7 @@ Must have:
 - [ ] GUI/HUD
   - [ ] Menu
   - [ ] In-Game:
-    - [ ] Lifes
+    - [x] Lifes
     - [x] Score
 - [ ] Level Design
   1. [ ] Environment
@@ -33,7 +33,7 @@ Must have:
 - [ ] Animations
   - [x] Player
   - [ ] Enemy
-- [ ] Scores
+- [x] Scores
 
 Nice to have:
 - [x] Music
